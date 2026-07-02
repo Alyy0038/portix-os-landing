@@ -12,6 +12,7 @@ export default function Hero() {
       <div className="absolute right-0 top-0 h-full w-full md:w-[55%] pointer-events-none" aria-hidden="true">
         <img src="/hero-object.webp" alt="" className="h-full w-full object-cover object-center md:object-left" style={{ opacity: 0.65, maskImage: "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.3) 25%, black 55%)", WebkitMaskImage: "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.3) 25%, black 55%)" }} />
         <div className="absolute inset-0" style={{ background: "linear-gradient(to top, #000 0%, transparent 40%)" }} />
+        
       </div>
       <div className="absolute top-28 left-8 flex flex-col gap-2" aria-hidden="true">
         <div className="flex items-center gap-2"><div className="h-px w-6 bg-zinc-700" /><span className="text-[9px] uppercase tracking-[0.2em] text-zinc-600">v0.1.0</span></div>

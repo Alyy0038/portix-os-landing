@@ -1,5 +1,6 @@
 "use client";
 import Navbar from "@/app/components/Navbar";
+import Ticker from "@/app/components/Ticker";  // ← nueva línea
 import Hero from "@/app/components/Hero";
 import Historia from "@/app/components/Historia";
 import Galeria from "@/app/components/Galeria";
@@ -13,6 +14,7 @@ export default function HomePage() {
   return (
     <main className="min-h-screen bg-black text-white">
       <Navbar />
+      <Ticker />   {/* ← nueva línea */}
       <Hero />
       <Historia />
       <Galeria />

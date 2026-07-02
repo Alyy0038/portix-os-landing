@@ -3,10 +3,10 @@ import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 
 const slides = [
-  { label: "Terminal", desc: "Interfaz de línea de comandos", img: "/gato1.jpeg" },
-  { label: "Boot Screen", desc: "Pantalla de arranque del sistema", img: "/gato2.jpeg" },
-  { label: "File System", desc: "Explorador de archivos", img: "/gato3.webp" },
-  { label: "Kernel", desc: "Vista del núcleo del sistema", img: "/gato4.webp" },
+  { label: "TERMINAL", desc: "Interfaz de línea de comandos", img: "/terminal.jpeg" },
+  { label: "SISTEMA", desc: "Panel de estado: CPU, memoria y almacenamiento", img: "/system.jpeg" },
+  { label: "MEMORY MAP", desc: "Gestión de memoria Buddy System (placeholder)", img: "/1.png" },
+  { label: "BOOTLOADER", desc: "Arranque BIOS + UEFI (placeholder)", img: "/2.png" },
 ];
 
 export default function Galeria() {
@@ -30,8 +30,9 @@ export default function Galeria() {
           <div>
             <p className="mb-3 text-xs uppercase tracking-[0.2em] text-zinc-600">El sistema</p>
             <h2 className="text-4xl font-black leading-tight md:text-5xl" style={{ fontFamily: "var(--font-playfair)" }}>
-              Capturas del sistema
-            </h2>
+  Capturas del{" "}
+<span style={{ WebkitTextStroke: "1px rgba(255,255,255,0.25)", color: "transparent" }}>sistema</span>
+</h2>
           </div>
           <span className="font-mono text-xs text-zinc-700 mb-2">
             {String(current + 1).padStart(2, "0")} / {String(slides.length).padStart(2, "0")}
